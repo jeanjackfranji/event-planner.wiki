@@ -46,10 +46,10 @@ The backend of the event planner project is built using Django, a high-level Pyt
 
 Example:
 
-Views: Define Django views to handle HTTP requests, retrieve data from the database, and render HTML templates.
-Models: Define Django models to represent database tables and define the structure of event-related data such as events, speakers, surveys, etc.
-Forms: Create Django forms to validate user input and handle form submissions for event registration, survey responses, etc.
-Controllers/Handlers: Implement logic to process user actions such as event registration, check-in, survey responses, etc.
+* Views: Define Django views to handle HTTP requests, retrieve data from the database, and render HTML templates.
+* Models: Define Django models to represent database tables and define the structure of event-related data such as events, speakers, surveys, etc.
+* Forms: Create Django forms to validate user input and handle form submissions for event registration, survey responses, etc.
+* Controllers/Handlers: Implement logic to process user actions such as event registration, check-in, survey responses, etc.
 
 ## Database
 The database stores persistent data for the event planner project. It is used to store information about events, users, survey responses, and other related data. The project uses a relational database management system (RDBMS) such as PostgreSQL to store structured data.
@@ -59,16 +59,17 @@ Communication between the frontend and backend occurs via HTTP requests and resp
 
 Example:
 
-GET Requests: Used to retrieve event data, user details, survey questions, etc.
-POST Requests: Used to submit form data such as event registrations, survey responses, etc.
-Response Formats: Responses are typically sent in JSON or HTML format depending on the request type and client requirements.
+* GET Requests: Used to retrieve event data, user details, survey questions, etc.
+* POST Requests: Used to submit form data such as event registrations, survey responses, etc.
+* Response Formats: Responses are typically sent in JSON or HTML format depending on the request type and client requirements.
 
 ## Scalability and Performance
 The architecture of the event planner project is designed to be scalable and performant, allowing it to handle a large number of users and events efficiently. Techniques such as database indexing, caching, and load balancing can be employed to improve performance as the application grows.
 
-Database Indexing: Index frequently queried fields to improve database query performance.
-Caching: Use caching mechanisms such as Django's caching framework or external caching services to cache frequently accessed data and reduce database load.
-Load Balancing: Distribute incoming requests across multiple server instances to distribute the workload and improve response times.
+Example:
+* Database Indexing: Index frequently queried fields to improve database query performance.
+* Caching: Use caching mechanisms such as Django's caching framework or external caching services to cache frequently accessed data and reduce database load.
+* Load Balancing: Distribute incoming requests across multiple server instances to distribute the workload and improve response times.
 
 ## Security
 Security is a critical aspect of the architecture, and measures are implemented to protect user data, prevent unauthorized access, and mitigate common web application security threats such as cross-site scripting (XSS), cross-site request forgery (CSRF), and SQL injection.
@@ -80,13 +81,13 @@ HTTPS: Use HTTPS to encrypt data transmitted between the client and server, prev
 CSRF Protection: Implement CSRF protection mechanisms to prevent CSRF attacks by validating request tokens.
 
 ## Example Scenario: User Registers for an Event
-The user navigates to the event registration page on the frontend.
-The frontend sends a GET request to the backend to retrieve event details and registration information.
-The backend processes the request, retrieves event data from the database, and sends back a JSON response containing the required information.
-The user fills out the registration form and submits it.
-The frontend sends a POST request to the backend with the registration data.
-The backend validates the user input, creates a new registration record in the database, and sends back a success response to the frontend.
-The frontend displays a confirmation message to the user, indicating that the registration was successful.
+* The user navigates to the event registration page on the frontend.
+* The frontend sends a GET request to the backend to retrieve event details and registration information.
+* The backend processes the request, retrieves event data from the database, and sends back a JSON response containing the required information.
+* The user fills out the registration form and submits it.
+* The frontend sends a POST request to the backend with the registration data.
+* The backend validates the user input, creates a new registration record in the database, and sends back a success response to the frontend.
+* The frontend displays a confirmation message to the user, indicating that the registration was successful.
 
 ## Conclusion
 The architecture of the event planner project follows best practices for building modern web applications, including a clear separation of concerns between the frontend and backend, scalable database design, and robust security measures. By adhering to these principles, the project aims to provide a reliable, efficient, and user-friendly platform for event management.
