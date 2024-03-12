@@ -91,3 +91,9 @@ CSRF Protection: Implement CSRF protection mechanisms to prevent CSRF attacks by
 
 ## Conclusion
 The architecture of the event planner project follows best practices for building modern web applications, including a clear separation of concerns between the frontend and backend, scalable database design, and robust security measures. By adhering to these principles, the project aims to provide a reliable, efficient, and user-friendly platform for event management.
+
+# Database Design
+
+Below you will find an ER Diagram explaining the different entities as well as their relationships:
+
+![ER Diagram](https://github.com/jeanjackfranji/event-planner/blob/main/resources/ER_Diagram.png)
