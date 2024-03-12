@@ -5,7 +5,7 @@ Outline:
 * [Project Overview](#project-overview)
 * [List the technologies and frameworks used in the project](#technologies-used)
 * [Architecture](#architecture)
-* Database Design
+* [Database Design](#database-design)
 * Modules and Components
 * User Roles and Permissions
 * Features
