@@ -6,9 +6,9 @@ Outline:
 * [List the technologies and frameworks used in the project](#technologies-used)
 * [Architecture](#architecture)
 * [Database Design](#database-design)
+* [UI Screenshots & Features](#features)
 * Modules and Components
 * User Roles and Permissions
-* Features
 * Implementation Details
 * Deployment
 * Future Enhancements
@@ -97,3 +97,27 @@ The architecture of the event planner project follows best practices for buildin
 Below you will find an ER Diagram explaining the different entities as well as their relationships:
 
 ![ER Diagram](https://github.com/jeanjackfranji/event-planner/blob/main/resources/ER_Diagram.png)
+
+# Features
+
+## Login Page:
+
+[Login Page](https://github.com/jeanjackfranji/event-planner/blob/main/resources/Login.png)
+
+## Events List:
+
+[Events List](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventList.png)
+
+## Event Details:
+
+### Overview Tab:
+
+[Overview](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventDetailsOverview.png)
+
+### Admin Tab:
+
+[Overview](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventDetailsAdminTab.png)
+
+### Agenda Tab:
+
+[Overview](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventDetailsAgenda.png)
