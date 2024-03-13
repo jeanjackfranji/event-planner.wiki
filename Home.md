@@ -102,22 +102,22 @@ Below you will find an ER Diagram explaining the different entities as well as t
 
 ## Login Page:
 
-[Login Page](https://github.com/jeanjackfranji/event-planner/blob/main/resources/Login.png)
+![Login Page](https://github.com/jeanjackfranji/event-planner/blob/main/resources/Login.png)
 
 ## Events List:
 
-[Events List](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventList.png)
+![Events List](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventList.png)
 
 ## Event Details:
 
 ### Overview Tab:
 
-[Overview](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventDetailsOverview.png)
+![Overview](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventDetailsOverview.png)
 
 ### Admin Tab:
 
-[Overview](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventDetailsAdminTab.png)
+![Overview](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventDetailsAdminTab.png)
 
 ### Agenda Tab:
 
-[Overview](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventDetailsAgenda.png)
+![Overview](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventDetailsAgenda.png)
