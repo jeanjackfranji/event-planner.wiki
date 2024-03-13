@@ -108,7 +108,7 @@ Below you will find an ER Diagram explaining the different entities as well as t
 
 ![Events List](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventList.png)
 
-## Event Details:
+## Event Details
 
 ### Overview Tab
 
