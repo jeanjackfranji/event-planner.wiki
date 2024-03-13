@@ -100,24 +100,24 @@ Below you will find an ER Diagram explaining the different entities as well as t
 
 # Features
 
-## Login Page:
+## Login Page
 
 ![Login Page](https://github.com/jeanjackfranji/event-planner/blob/main/resources/Login.png)
 
-## Events List:
+## Events List
 
 ![Events List](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventList.png)
 
 ## Event Details:
 
-### Overview Tab:
+### Overview Tab
 
 ![Overview](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventDetailsOverview.png)
 
-### Admin Tab:
+### Admin Tab
 
 ![Overview](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventDetailsAdminTab.png)
 
-### Agenda Tab:
+### Agenda Tab
 
 ![Overview](https://github.com/jeanjackfranji/event-planner/blob/main/resources/EventDetailsAgenda.png)
